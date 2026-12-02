@@ -1,0 +1,11 @@
+[versions]
+catalog-update-plugin = "1.1.2"
+commons-lang3 = "3.22.0"
+versions-plugin = "0.67.0"
+
+[libraries]
+commons-lang3 = { module = "org.apache.commons:commons-lang3", version.ref = "commons-lang3" }
+
+[plugins]
+version-catalog-update = { id = "nl.littlerobots.version-catalog-update", version.ref = "catalog-update-plugin" }
+versions = { id = "io.github.ben-manes.versions", version.ref = "versions-plugin" }
